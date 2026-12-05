@@ -5,7 +5,7 @@ import { Button, buttonVariants } from "@/components/ui/button"
 import { Sheet, SheetClose, SheetContent, SheetDismiss, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 import { jsmWindowsDownloadUrl } from "@/lib/release"
 
-const registerUrl = "https://auth.hyperdatalab.org/register"
+const registerUrl = "https://hyperdatalab.org/register"
 const links = [
   { label: "nav.features", href: "#tinh-nang" },
   { label: "nav.process", href: "#quy-trinh" },

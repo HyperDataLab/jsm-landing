@@ -19,3 +19,10 @@ The download CTA uses the latest published GitHub Release by default. Set `VITE_
 - Heroicons React
 
 Run `npm run build` to type-check and build the site. Run `npm run preview` to serve the production build locally.
+
+## Deploy to Cloudflare Workers
+
+`jsm.hyperdatalab.org` is served as Cloudflare Workers static assets (Worker `hyperdatalab-jsm`, config in `wrangler.jsonc`).
+
+- `npm run deploy`: build and deploy (`npx wrangler login` first).
+- `npm run preview`: build and serve locally with Wrangler.

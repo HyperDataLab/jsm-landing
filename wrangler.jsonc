@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // jsm.hyperdatalab.org: Vite landing page served as Cloudflare Workers static assets.
+  "name": "hyperdatalab-jsm",
+  "compatibility_date": "2026-11-11",
+  "assets": {
+    "directory": "./dist"
+  },
+  "observability": { "enabled": true },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "jsm.hyperdatalab.org", "custom_domain": true }
+  ]
+}

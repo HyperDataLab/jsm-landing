@@ -28,3 +28,6 @@ Thumbs.db
 # Editor workspace settings
 .vscode/*
 !.vscode/extensions.json
+# Wrangler local state
+.wrangler/
+.dev.vars
