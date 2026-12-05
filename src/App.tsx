@@ -17,7 +17,7 @@ import { buttonVariants } from "@/components/ui/button"
 import { FloatingNavbar } from "@/components/floating-navbar"
 import { jsmWindowsDownloadUrl } from "@/lib/release"
 
-const registerUrl = "https://auth.hyperdatalab.org/register"
+const registerUrl = "https://hyperdatalab.org/register"
 
 function Reveal({ children, className }: { children: ReactNode; className?: string }) {
   const reduceMotion = useReducedMotion()
